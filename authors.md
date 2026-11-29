@@ -9,7 +9,7 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/fastverse/fastverse/blob/main/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/fastverse/fastverse/blob/cloudtune/eval-member-01-r0715-dee273d8971a-a/DESCRIPTION)
 
 Krantz S (2026). *fastverse: A Suite of High-Performance Packages for
 Statistics and Data Manipulation*. R package version 0.3.4,
